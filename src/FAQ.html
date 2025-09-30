@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DuBu Martial Arts</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+    .navbar {
+      background-color: #c0392b;
+    }
+
+    .navbar-brand img {
+      width: 35px;
+      margin-right: 10px;
+    }
+
+    .hero {
+      background-image: url('https://st3.depositphotos.com/1000580/12545/i/450/depositphotos_125453300-stock-photo-silhouette-of-warrior.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+    }
+
+    .btn-explores {
+      background-color: #c0392b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+            margin: 0 auto;
+            max-width: 200px;
+            text-align: center;
+    }
+     body {
+      background-color: #f8f9fa;
+      font-family: Arial, sans-serif;
+    }
+    .faqs-container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .faq-header {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+    .faq-item {
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 10px;
+      background-color: #f1f1f1;
+    }
+    .btn-contact {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+      footer {
+      background-color: white;
+      color: #ecf0f1;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .footer-content {
+      color: #ffffff;
+      padding-top: 20px;
+    }
+
+    .footer-links a {
+      color: #e74c3c;
+      display: block;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <a class="navbar-brand" href="#">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo"> DuBu Martial Arts
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="Classes.html">Classes & Memberships</a></li>
+            <li class="nav-item"><a class="nav-link" href="Schedules.html">Class Schedules</a></li>
+            <li class="nav-item"><a class="nav-link" href="Instructors.html">Instructors</a></li>
+            <li class="nav-item"><a class="nav-link" href="Facilities.html">Facilities</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Welcome to DuBu Martial Arts</h1>
+        <br>
+        <a href="Register.html" class="btn-explores">Register Now</a>
+    </div>
+</div>
+
+<!-- FAQs Section -->
+<div class="faqs-container">
+    <h2 class="faq-header">Frequently Asked Questions</h2>
+
+    <!-- FAQ 1 -->
+    <div class="faq-item">
+        <h5>
+            <a class="d-flex justify-content-between align-items-center" data-toggle="collapse" href="#faq1" role="button" aria-expanded="false" aria-controls="faq1">
+                What martial arts classes do you offer?
+                <span class="ml-auto">&#x25BC;</span>
+            </a>
+        </h5>
+        <div class="collapse" id="faq1">
+            <p>We offer a variety of martial arts classes, including Judo, Karate, Taekwondo, Muay Thai, Jiu-Jitsu, and specialized classes for kids.</p>
+        </div>
+    </div>
+
+    <!-- FAQ 2 -->
+    <div class="faq-item">
+        <h5>
+            <a class="d-flex justify-content-between align-items-center" data-toggle="collapse" href="#faq2" role="button" aria-expanded="false" aria-controls="faq2">
+                What are the membership packages available?
+                <span class="ml-auto">&#x25BC;</span>
+            </a>
+        </h5>
+        <div class="collapse" id="faq2">
+            <p>We have several membership packages: Basic, Intermediate, Advanced, Elite, Private Tuition, and Junior, each offering different levels of access to classes and facilities.</p>
+        </div>
+    </div>
+
+    <!-- FAQ 3 -->
+    <div class="faq-item">
+        <h5>
+            <a class="d-flex justify-content-between align-items-center" data-toggle="collapse" href="#faq3" role="button" aria-expanded="false" aria-controls="faq3">
+                Do you offer classes for beginners?
+                <span class="ml-auto">&#x25BC;</span>
+            </a>
+        </h5>
+        <div class="collapse" id="faq3">
+            <p>Yes, we offer classes for all skill levels, from beginner to advanced. Our instructors will guide you based on your experience and skill level.</p>
+        </div>
+    </div>
+
+    <!-- FAQ 4 -->
+    <div class="faq-item">
+        <h5>
+            <a class="d-flex justify-content-between align-items-center" data-toggle="collapse" href="#faq4" role="button" aria-expanded="false" aria-controls="faq4">
+                Can I try a class before signing up?
+                <span class="ml-auto">&#x25BC;</span>
+            </a>
+        </h5>
+        <div class="collapse" id="faq4">
+            <p>Yes, we offer a free trial class for new members to experience our training environment and meet our instructors.</p>
+        </div>
+    </div>
+
+    <!-- FAQ 5 -->
+    <div class="faq-item">
+        <h5>
+            <a class="d-flex justify-content-between align-items-center" data-toggle="collapse" href="#faq5" role="button" aria-expanded="false" aria-controls="faq5">
+                What age groups are classes available for?
+                <span class="ml-auto">&#x25BC;</span>
+            </a>
+        </h5>
+        <div class="collapse" id="faq5">
+            <p>We have classes for all ages, including kids’ classes for younger martial artists and adult classes.</p>
+        </div>
+    </div>
+
+    <!-- FAQ 6 -->
+    <div class="faq-item">
+        <h5>
+            <a class="d-flex justify-content-between align-items-center" data-toggle="collapse" href="#faq6" role="button" aria-expanded="false" aria-controls="faq6">
+                Are there any discounts available for families?
+                <span class="ml-auto">&#x25BC;</span>
+            </a>
+        </h5>
+        <div class="collapse" id="faq6">
+            <p>Yes, we offer family discounts for multiple family members who sign up together. Please contact us for more information on family packages.</p>
+        </div>
+    </div>
+
+    <!-- Contact for More Questions Button -->
+    <div class="btn-contact">
+        <a href="ContactUs.html" class="btn btn-primary">Contact for More Questions</a>
+    </div>
+</div>
+
+<!-- Footer -->
+<!-- Footer Section -->
+<footer class="bg-light py-4">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-12 text-center mb-3">
+                <h5 class="text-dark">DuBu | All Rights Reserved</h5>
+            </div>
+            <div class="col-md-3 text-center mb-4 mb-md-0">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo" style="width: 120px; height: 120px;">
+            </div>
+            <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+                <h6 class="text-dark">Any Questions?</h6>
+                <div class="footer-links">
+                    <a href="FAQ.html" class="d-block">FAQs</a>
+                    <a href="ContactUs.html" class="d-block">Contact Us</a>
+                </div>
+            </div>
+            <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+                <h6 class="text-dark">Company</h6>
+                <div class="footer-links">
+                    <a href="AboutUs.html" class="d-block">About Us</a>
+                    <a href="Blog.html" class="d-block">DoBu Blog</a>
+                </div>
+            </div>
+            <div class="col-md-3 text-center text-md-left">
+                <h6 class="text-dark">Follow Us</h6>
+                <div>
+                    <a href="https://www.facebook.com" target="_blank">
+                        <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/facebook.svg" alt="Facebook" width="30" class="social-icon mx-2">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank">
+                        <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/instagram.svg" alt="Instagram" width="30" class="social-icon mx-2">
+                    </a>
+                    <a href="https://www.pinterest.com" target="_blank">
+                        <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/pinterest.svg" alt="Pinterest" width="30" class="social-icon mx-2">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>

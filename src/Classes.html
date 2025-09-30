@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuBu Martial Arts</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #333;
+      color: #fff;
+    }
+
+    .navbar {
+      background-color: #c0392b;
+    }
+
+    .navbar-brand img {
+      width: 35px;
+      margin-right: 10px;
+    }
+
+    .hero {
+      background-image: url('https://st3.depositphotos.com/1000580/12545/i/450/depositphotos_125453300-stock-photo-silhouette-of-warrior.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+    }
+
+    .btn-explores {
+      background-color: #c0392b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+            margin: 0 auto;
+            max-width: 200px;
+            text-align: center;
+    }
+
+    body {
+      background-color: #000000;
+      color: #f8f9fa; /* Light gray text color */
+    }
+
+    .table-title {
+      font-weight: bold;
+      font-size: 1.3rem;
+      color: #ffc107; /* Yellow color for titles */
+      margin-top: 20px;
+    }
+
+    .table thead th {
+      background-color: #343a40; /* Dark gray */
+      color: #ffffff; /* White text */
+    }
+
+    .table tbody tr:nth-child(odd) {
+      background-color: #1c1c1c; /* Darker gray for odd rows */
+    }
+    .table tbody tr:nth-child(even) {
+      background-color: #2e2e2e; /* Lighter dark gray for even rows */
+    }
+
+
+    .table tbody td {
+      color: #f8f9fa; /* Light gray text */
+    }
+
+    .button-container {
+    margin-top: 20px;
+    }
+
+     footer {
+      background-color: white;
+      color: #ecf0f1;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .footer-content {
+      color: #ffffff;
+      padding-top: 20px;
+    }
+
+    .footer-links a {
+      color: #e74c3c;
+      display: block;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <a class="navbar-brand" href="#">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo"> DuBu Martial Arts
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="Classes.html">Classes & Memberships</a></li>
+      <li class="nav-item"><a class="nav-link" href="Schedules.html">Class Schedules</a></li>
+      <li class="nav-item"><a class="nav-link" href="Instructors.html">Instructors</a></li>
+      <li class="nav-item"><a class="nav-link" href="Facilities.html">Facilities</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Welcome to DuBu Martial Arts</h1>
+  </div>
+</div>
+
+<div class="container my-4">
+  <!-- First Table -->
+  <div class="table-title">Prices and Membership Options</div>
+  <table class="table table-bordered mt-2">
+    <thead>
+    <tr>
+      <th>Package</th>
+      <th>Price</th>
+    </tr>
+    </thead>
+    <tbody>
+    <!-- 6 rows with text -->
+    <tr>
+      <td>Basic (1 martial art - 2 sessions per week) - monthly fee</td>
+      <td>$25.00</td>
+    </tr>
+    <tr>
+      <td>Intermediate (1 martial art - 3 sessions per week) - monthly fee</td>
+      <td>$35.00</td>
+    </tr>
+    <tr>
+      <td>Advanced (any martial arts - 5 sessions per week) - monthly fee</td>
+      <td>$45.00</td>
+    </tr>
+    <tr>
+      <td>Elite (Unlimited Classes)</td>
+      <td>$60.00</td>
+    </tr>
+    <tr>
+      <td>Private martial arts tuition - per hour</td>
+      <td>$15.00</td>
+    </tr>
+    <tr>
+      <td>Junior membership - can attend all-kids martial art sessions</td>
+      <td>$25.00</td>
+    </tr>
+    </tbody>
+  </table>
+  <br> <br>
+  <!-- Second Table Title -->
+  <div class="table-title">Specialist Course and Fitness Training</div>
+  <table class="table table-bordered mt-2">
+    <thead>
+    <tr>
+      <th>Course</th>
+      <th>Price</th>
+    </tr>
+    </thead>
+    <tbody>
+    <!-- 3 rows with text -->
+    <tr>
+      <td>Six week's beginner self defence course</td>
+      <td>$180.00</td>
+    </tr>
+    <tr>
+      <td>Use of Fitness Room - per visit</td>
+      <td>$6.00</td>
+    </tr>
+    <tr>
+      <td>Personal Fitness Training - per hour</td>
+      <td>$35.00</td>
+    </tr>
+    </tbody>
+  </table>
+
+  <!-- Buttons -->
+  <div class="button-container d-flex justify-content-center">
+    <a href="Register.html" class="btn btn-primary mr-2">Register</a>
+    <a href="Schedules.html" class="btn btn-warning">See Timetable</a>
+  </div>
+</div>
+</div>
+<br> <br>
+<!-- Footer -->
+<!-- Footer Section -->
+<footer class="bg-light py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 text-center mb-3">
+        <h5 class="text-dark">DuBu | All Rights Reserved</h5>
+      </div>
+      <div class="col-md-3 text-center mb-4 mb-md-0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo" style="width: 120px; height: 120px;">
+      </div>
+      <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+        <h6 class="text-dark">Any Questions?</h6>
+        <div class="footer-links">
+          <a href="FAQ.html" class="d-block">FAQs</a>
+          <a href="ContactUs.html" class="d-block">Contact Us</a>
+        </div>
+      </div>
+      <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+        <h6 class="text-dark">Company</h6>
+        <div class="footer-links">
+          <a href="AboutUs.html" class="d-block">About Us</a>
+          <a href="Blog.html" class="d-block">DoBu Blog</a>
+        </div>
+      </div>
+      <div class="col-md-3 text-center text-md-left">
+        <h6 class="text-dark">Follow Us</h6>
+        <div>
+          <a href="https://www.facebook.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/facebook.svg" alt="Facebook" width="30" class="social-icon mx-2">
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/instagram.svg" alt="Instagram" width="30" class="social-icon mx-2">
+          </a>
+          <a href="https://www.pinterest.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/pinterest.svg" alt="Pinterest" width="30" class="social-icon mx-2">
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>

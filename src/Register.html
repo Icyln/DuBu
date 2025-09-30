@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuBu Martial Arts</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <style>
+    body {
+      background-color: #ffffff;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      background-color: #c0392b;
+    }
+
+    .navbar-brand img {
+      width: 35px;
+      margin-right: 10px;
+    }
+
+    .hero {
+      background-image: url('https://st3.depositphotos.com/1000580/12545/i/450/depositphotos_125453300-stock-photo-silhouette-of-warrior.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+    }
+
+     .register-container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .form-title {
+      text-align: center;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: white;
+      color: #ecf0f1;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .footer-content {
+      color: #ffffff;
+      padding-top: 20px;
+    }
+
+    .footer-links a {
+      color: #e74c3c;
+      display: block;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <a class="navbar-brand" href="#">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo"> DuBu Martial Arts
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="Classes.html">Classes & Memberships</a></li>
+      <li class="nav-item"><a class="nav-link" href="Schedules.html">Class Schedules</a></li>
+      <li class="nav-item"><a class="nav-link" href="Instructors.html">Instructors</a></li>
+      <li class="nav-item"><a class="nav-link" href="Facilities.html">Facilities</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Welcome to DuBu Martial Arts</h1>
+  </div>
+</div>
+
+<!-- Register Form Section -->
+<div class="register-container">
+  <h2 class="form-title">Register</h2>
+  <form id="registerForm" action="ThankYou2.html" method="POST" novalidate>
+
+    <!-- Name Field -->
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input type="text" class="form-control" id="name" name="name" placeholder="Enter your name" required>
+      <div class="invalid-feedback">Please enter your name.</div>
+    </div>
+
+    <!-- Email Field -->
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" class="form-control" id="email" name="email" placeholder="Enter your email" required>
+      <div class="invalid-feedback">Please enter a valid email address.</div>
+    </div>
+
+    <!-- Phone Number Field -->
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" class="form-control" id="phone" name="phone" placeholder="Enter your phone number" required>
+      <div class="invalid-feedback">Please enter your phone number.</div>
+    </div>
+
+    <!-- Membership Package Selection -->
+    <div class="form-group">
+      <label for="membership">Membership Package</label>
+      <select class="form-control" id="membership" name="membership" required>
+        <option value="">Select a package</option>
+        <option>Basic</option>
+        <option>Intermediate</option>
+        <option>Advanced</option>
+        <option>Elite</option>
+        <option>Private Tuition</option>
+        <option>Junior</option>
+      </select>
+      <div class="invalid-feedback">Please select a membership package.</div>
+    </div>
+
+    <!-- Classes Selection -->
+    <div class="form-group">
+      <label for="class">Class</label>
+      <select class="form-control" id="class" name="class" required>
+        <option value="">Select a class</option>
+        <option>Judo</option>
+        <option>Karate</option>
+        <option>Taekwondo</option>
+        <option>Muay Thai</option>
+        <option>Jiu-Jitsu</option>
+        <option>Kids Judo</option>
+        <option>Kids Karate</option>
+        <option>Kids Taekwondo</option>
+        <option>Kids Jiu-Jitsu</option>
+      </select>
+      <div class="invalid-feedback">Please select a class.</div>
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" class="btn btn-primary btn-block" >Register</button>
+
+  </form>
+</div>
+
+<script>
+  (function() {
+    'use strict';
+    window.addEventListener('load', function() {
+      var form = document.getElementById('registerForm');
+      form.addEventListener('submit', function(event) {
+        if (form.checkValidity() === false) {
+          event.preventDefault();
+          event.stopPropagation();
+        } else {
+          window.location.href = 'ThankYou1.html';
+        }
+        form.classList.add('was-validated');
+      }, false);
+    }, false);
+  })();
+</script>
+
+<!-- Footer -->
+<!-- Footer Section -->
+<footer class="bg-light py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 text-center mb-3">
+        <h5 class="text-dark">DuBu | All Rights Reserved</h5>
+      </div>
+      <div class="col-md-3 text-center mb-4 mb-md-0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo" style="width: 120px; height: 120px;">
+      </div>
+      <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+        <h6 class="text-dark">Any Questions?</h6>
+        <div class="footer-links">
+          <a href="FAQ.html" class="d-block">FAQs</a>
+          <a href="ContactUs.html" class="d-block">Contact Us</a>
+        </div>
+      </div>
+      <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+        <h6 class="text-dark">Company</h6>
+        <div class="footer-links">
+          <a href="AboutUs.html" class="d-block">About Us</a>
+          <a href="Blog.html" class="d-block">DoBu Blog</a>
+        </div>
+      </div>
+      <div class="col-md-3 text-center text-md-left">
+        <h6 class="text-dark">Follow Us</h6>
+        <div>
+          <a href="https://www.facebook.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/facebook.svg" alt="Facebook" width="30" class="social-icon mx-2">
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/instagram.svg" alt="Instagram" width="30" class="social-icon mx-2">
+          </a>
+          <a href="https://www.pinterest.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/pinterest.svg" alt="Pinterest" width="30" class="social-icon mx-2">
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
+

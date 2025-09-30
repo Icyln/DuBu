@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuBu Martial Arts</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #333;
+      color: #fff;
+    }
+
+    .navbar {
+      background-color: #c0392b;
+    }
+
+    .navbar-brand img {
+      width: 35px;
+      margin-right: 10px;
+    }
+
+    .hero {
+      background-image: url('https://st3.depositphotos.com/1000580/12545/i/450/depositphotos_125453300-stock-photo-silhouette-of-warrior.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+    }
+
+    .section {
+      padding: 40px 0;
+    }
+
+    h2 {
+      color: white;
+      font-size: 1.75rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .button {
+      padding: 10px 50px;
+      background-color: #c0392b;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .btn-explores {
+      background-color: #c0392b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+            margin: 0 auto;
+            max-width: 200px;
+            text-align: center;
+    }
+
+    .instructor-title {
+      font-weight: bold;
+      font-size: 1.3rem;
+      color: #ffc107; /* Yellow color for titles */
+      margin-top: 20px;
+      margin-left: 500px;
+    }
+
+
+    /* Image styling within each box */
+    .image-box  {
+     background-color: #f8f9fa;
+     padding: 15px;
+     border-radius: 8px;
+     box-shadow: 0px 4px 8px rgba (0, 0, 0, 0.1);
+     text-align: center;
+     margin-bottom: 20px;
+     min-height: 350px;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+    }
+
+    .image-box img {
+    width: 100%;
+    height: 180px;
+    object-lift: cover;
+    border-radius: 8px;
+    }
+
+    /* Text styling in each box */
+    .image-box h5 {
+      color: black;
+      margin-top: 10px;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+    .image-box p {
+      color: black; /* Gray text for description */
+    }
+
+    footer {
+      background-color: white;
+      color: #ecf0f1;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .footer-content {
+      color: #ffffff;
+      padding-top: 20px;
+    }
+
+    .footer-links a {
+      color: #e74c3c;
+      display: block;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <a class="navbar-brand" href="#">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo"> DuBu Martial Arts
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="Classes.html">Classes & Memberships</a></li>
+      <li class="nav-item"><a class="nav-link" href="Schedules.html">Class Schedules</a></li>
+      <li class="nav-item"><a class="nav-link" href="Instructors.html">Instructors</a></li>
+      <li class="nav-item"><a class="nav-link" href="Facilities.html">Facilities</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Welcome to DuBu Martial Arts</h1>
+    <br>
+    <a href="Register.html" class="btn-explores">Register Now</a>
+  </div>
+</div>
+<br>
+<div class="container my-4">
+  <div class="instructor-title">Our Facilities</div>
+  <br> <br>
+  <div class="row">
+    <!-- First Row of Boxes -->
+    <div class="col-md-4">
+      <div class="image-box">
+        <img src="https://www.rebath.com/uploads/2024/02/Walnut-Vein-Cut-Refresh-low-res-1536x1066.jpg" alt="Image 1">
+        <h5>Showers</h5>
+        <p>Convenient and hygienic shower facilities are available
+          to help you refresh after your session.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYzwRAcTW9mGIADKridhyyqneSVndzM1CHSw&s" alt="Image 2">
+        <h5>Fully Equipped Gym</h5>
+        <p>high-quality equipment, including cardio machines, free weights,
+          and resistance machines to support all fitness levels and workout styles.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvBw94hXVwlLkGUhgsHfvW_qes6rjeqKjh7A&s" alt="Image 3">
+        <h5>Matted Material Arts Area</h5>
+        <p>provide safety and comfort for martial arts practice,
+          allowing for optimal training in various disciplines.
+          </p>
+      </div>
+    </div>
+  </div>
+  <div class="row">
+    <!-- Second Row of Boxes -->
+    <div class="col-md-4">
+      <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMVyN8hZQv2RERXlcknNrFl11z8TNOvO5JCA&s" alt="Image 4">
+        <h5>Sauna</h5>
+        <p>Enjoy our sauna to help relax muscles, improve circulation,
+          and promote post-workout recovery.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEbsNC6uv4hR60qvRhPy0yZIizi82FXxX7Ew&s" alt="Image 5">
+        <h5>Steam Room</h5>
+        <p>Offers a warm, humid environment ideal for relaxing and detoxifying
+          helping to relieve muscle tension and improve respiratory health.
+        </p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="image-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvXO8X-RYrEFDE3ssMZ_xdJdiBUyKwn41lwg&s" alt="Image 6">
+        <h5>Changing Room</h5>
+        <p>Clean and secure changing rooms provide a comfortable space
+          to prepare before and after your workout.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer Section -->
+<footer class="bg-light py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 text-center mb-3">
+        <h5 class="text-dark">DuBu | All Rights Reserved</h5>
+      </div>
+      <div class="col-md-3 text-center mb-4 mb-md-0">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo" style="width: 120px; height: 120px;">
+      </div>
+      <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+        <h6 class="text-dark">Any Questions?</h6>
+        <div class="footer-links">
+          <a href="FAQ.html" class="d-block">FAQs</a>
+          <a href="ContactUs.html" class="d-block">Contact Us</a>
+        </div>
+      </div>
+      <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+        <h6 class="text-dark">Company</h6>
+        <div class="footer-links">
+          <a href="AboutUs.html" class="d-block">About Us</a>
+          <a href="Blog.html" class="d-block">DoBu Blog</a>
+        </div>
+      </div>
+      <div class="col-md-3 text-center text-md-left">
+        <h6 class="text-dark">Follow Us</h6>
+        <div>
+          <a href="https://www.facebook.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/facebook.svg" alt="Facebook" width="30" class="social-icon mx-2">
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/instagram.svg" alt="Instagram" width="30" class="social-icon mx-2">
+          </a>
+          <a href="https://www.pinterest.com" target="_blank">
+            <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/pinterest.svg" alt="Pinterest" width="30" class="social-icon mx-2">
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>

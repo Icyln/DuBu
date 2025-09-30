@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DuBu Martial Arts</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #333;
+      color: #fff;
+    }
+
+    .navbar {
+      background-color: #c0392b;
+    }
+
+    .navbar-brand img {
+      width: 35px;
+      margin-right: 10px;
+    }
+
+    .hero {
+      background-image: url('https://st3.depositphotos.com/1000580/12545/i/450/depositphotos_125453300-stock-photo-silhouette-of-warrior.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+    }
+
+    .button {
+      padding: 10px 50px;
+      background-color: #c0392b;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .btn-explores {
+      background-color: #c0392b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+            margin: 0 auto;
+            max-width: 200px;
+            text-align: center;
+    }
+
+    .about-container {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .section-title {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+    .about-content {
+      margin-bottom: 40px;
+    }
+    .about-text {
+      color: #333333;
+      font-size: 1.1em;
+      line-height: 1.6;
+      text-align: justify;
+    }
+    .about-image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .mission-statement {
+      font-style: italic;
+      font-size: 1.2em;
+      color: #555;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .values {
+      text-align: center;
+      margin: 20px 0;
+      color: black;
+    }
+    .value-icon {
+      font-size: 2.5em;
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+    .testimonial-item {
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    footer {
+      background-color: white;
+      color: #ecf0f1;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .footer-content {
+      color: #ffffff;
+      padding-top: 20px;
+    }
+
+    .footer-links a {
+      color: #e74c3c;
+      display: block;
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <a class="navbar-brand" href="#">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo"> DuBu Martial Arts
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="Classes.html">Classes & Memberships</a></li>
+            <li class="nav-item"><a class="nav-link" href="Schedules.html">Class Schedules</a></li>
+            <li class="nav-item"><a class="nav-link" href="Instructors.html">Instructors</a></li>
+            <li class="nav-item"><a class="nav-link" href="Facilities.html">Facilities</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Welcome to DuBu Martial Arts</h1>
+        <br>
+        <a href="Register" class="btn-explores">Register Now</a>
+    </div>
+</div>
+
+<div class="about-container">
+    <h2 class="section-title">About DuBu Martial Arts</h2>
+
+    <!-- Mission Statement -->
+    <p class="mission-statement">"Empowering individuals through discipline, resilience, and community."</p>
+
+    <!-- First Section: Image and Text Side by Side -->
+    <div class="row about-content align-items-center">
+        <div class="col-md-6">
+            <img src="https://img.freepik.com/premium-photo/martial-arts-instructor-demonstrating-move-dojo_1233889-4660.jpg" alt="DuBu Martial Arts Training" class="about-image">
+        </div>
+        <div class="col-md-6">
+            <p class="about-text">
+                DuBu Martial Arts was founded with a mission to empower individuals through the discipline, strength, and focus that martial arts training provides. We offer a variety of classes designed for all ages and skill levels, from beginners to advanced practitioners. Our skilled instructors bring years of experience in various martial arts forms, including Judo, Karate, Taekwondo, Muay Thai, and Jiu-Jitsu.
+            </p>
+        </div>
+    </div>
+
+    <!-- Second Section: Text and Image Side by Side -->
+    <div class="row about-content align-items-center">
+        <div class="col-md-6">
+            <p class="about-text">
+                At DuBu Martial Arts, we believe that martial arts is more than just physical training; it's a way to build character, resilience, and a sense of community. Our dojo fosters a welcoming and supportive environment where students can grow at their own pace, develop confidence, and make lifelong connections.
+            </p>
+        </div>
+        <div class="col-md-6">
+            <img src="https://th-thumbnailer.cdn-si-edu.com/bYzZ1PBzDSB_FqErOC5oC2XTVIo=/800x450/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/53/d3/53d3f5fe-61bd-43e3-8c5d-38ff0b87f61f/social_media_image.jpg" alt="DuBu Martial Arts Community" class="about-image">
+        </div>
+    </div>
+
+    <!-- Our Values Section -->
+    <h3 class="section-title">Our Values</h3>
+    <div class="values row">
+        <div class="col-md-4 text-center">
+            <i class="value-icon fas fa-user-shield"></i>
+            <h5>Integrity</h5>
+            <p>We uphold honesty and respect in every interaction.</p>
+        </div>
+        <div class="col-md-4 text-center">
+            <i class="value-icon fas fa-dumbbell"></i>
+            <h5>Strength</h5>
+            <p>Building strength, both physically and mentally, in every student.</p>
+        </div>
+        <div class="col-md-4 text-center">
+            <i class="value-icon fas fa-handshake"></i>
+            <h5>Community</h5>
+            <p>We are stronger together, supporting each other every step.</p>
+        </div>
+    </div>
+
+    <!-- Testimonials Carousel -->
+    <h3 class="section-title">Testimonials</h3>
+    <div id="testimonialCarousel" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <p class="testimonial-item">"DuBu Martial Arts has changed my life! I've gained confidence and made great friends." - Sarah K.</p>
+            </div>
+            <div class="carousel-item">
+                <p class="testimonial-item">"The instructors are amazing and really push us to be our best selves." - Mike D.</p>
+            </div>
+            <div class="carousel-item">
+                <p class="testimonial-item">"A great environment for kids and adults alike. Highly recommend it!" - Lisa M.</p>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#testimonialCarousel" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#testimonialCarousel" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+
+</div>
+
+<!-- Footer -->
+<!-- Footer Section -->
+<footer class="bg-light py-4">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-12 text-center mb-3">
+                <h5 class="text-dark">DuBu | All Rights Reserved</h5>
+            </div>
+            <div class="col-md-3 text-center mb-4 mb-md-0">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Yin_and_Yang_symbol.svg/640px-Yin_and_Yang_symbol.svg.png" alt="DoBu Logo" style="width: 120px; height: 120px;">
+            </div>
+            <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+                <h6 class="text-dark">Any Questions?</h6>
+                <div class="footer-links">
+                    <a href="FAQ.html" class="d-block">FAQs</a>
+                    <a href="ContactUs.html" class="d-block">Contact Us</a>
+                </div>
+            </div>
+            <div class="col-md-3 text-center text-md-left mb-4 mb-md-0">
+                <h6 class="text-dark">Company</h6>
+                <div class="footer-links">
+                    <a href="AboutUs.html" class="d-block">About Us</a>
+                    <a href="Blog.html" class="d-block">DoBu Blog</a>
+                </div>
+            </div>
+            <div class="col-md-3 text-center text-md-left">
+                <h6 class="text-dark">Follow Us</h6>
+                <div>
+                    <a href="https://www.facebook.com" target="_blank">
+                        <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/facebook.svg" alt="Facebook" width="30" class="social-icon mx-2">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank">
+                        <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/instagram.svg" alt="Instagram" width="30" class="social-icon mx-2">
+                    </a>
+                    <a href="https://www.pinterest.com" target="_blank">
+                        <img src="https://www.gobble.com/wp-content/themes/gobble/images/social/pinterest.svg" alt="Pinterest" width="30" class="social-icon mx-2">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</body>
+
+</html>
